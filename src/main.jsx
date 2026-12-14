@@ -177,7 +177,7 @@ function App() {
           <div className="contact-kicker"><span className="status-dot" /> HAVE A PROJECT OR ROLE IN MIND?</div>
           <h2>Let’s make<br /><span className="serif-accent">something matter.</span></h2>
           <p>I’m looking for software development opportunities where I can contribute with React, keep growing with Node.js and Express, and work with people who care about building useful products. Have a role, project, or idea in mind? Let’s talk.</p>
-          <a className="button button-primary contact-button" href="mailto:YOUR_EMAIL@example.com">Start a conversation <ArrowUpRight size={17} /></a>
+          <a className="button button-primary contact-button" href="mailto:gosimulu@gmail.com">Start a conversation <ArrowUpRight size={17} /></a>
           <div className="contact-foot"><span>GOOD WORK STARTS WITH A CONVERSATION.</span><span>ADDIS ABABA · ETHIOPIA</span></div>
         </section>
       </main>
